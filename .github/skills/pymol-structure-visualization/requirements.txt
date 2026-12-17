@@ -1,0 +1,16 @@
+# pymol-structure-visualization skill dependencies
+#
+# Core functionality (PDB parsing, spatial grid, residue chemistry classification, CSV/JSON/Mermaid/PyMOL
+# script generation) depends **only on the Python 3.9+ standard library**; it runs without installing any third-party package.
+#
+# This is deliberate: contact analysis must run on any machine (including CI containers
+# and servers without PyMOL); PyMOL is only an optional renderer.
+#
+# Everything below is an optional extra:
+
+# PyMOL — only needed to execute the generated .pml visualisation scripts; not a dependency of the analysis.
+#   conda install -c conda-forge pymol-open-source
+#   or download and install from https://pymol.org
+
+# Optional: to cross-check the parser's results with Biopython
+# biopython>=1.80

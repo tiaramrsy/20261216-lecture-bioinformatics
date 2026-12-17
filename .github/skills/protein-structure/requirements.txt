@@ -1,0 +1,15 @@
+# protein-structure skill dependencies
+#
+# Core functionality (PDB parsing, geometry, built-in secondary structure) depends only on the Python 3.9+ standard library;
+# it runs without installing any third-party package.
+#
+# Everything below is an optional extra:
+
+# UniProt metadata lookup (scripts/uniprot_client.py)
+requests>=2.28
+
+# To cross-check the parser's results with Biopython (optional)
+# biopython>=1.80
+
+# The external DSSP program must be installed separately; it is not a pip dependency:
+#   conda install -c bioconda dssp   (provides the mkdssp executable)

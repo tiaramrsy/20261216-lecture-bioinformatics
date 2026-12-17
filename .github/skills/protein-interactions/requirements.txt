@@ -1,0 +1,19 @@
+# protein-interactions skill dependencies
+#
+# Core functionality (PLIP XML parsing, AlphaFold model selection, summary statistics, Mermaid / PyMOL generation)
+# depends only on the Python 3.9+ standard library:
+#   - xml.etree.ElementTree  → PLIP report.xml parsing
+#   - json / csv / zipfile   → report I/O and reading AlphaFold packages
+# It runs without installing any third-party package.
+
+# Everything below is an optional extra:
+
+# To regenerate PLIP reports locally, install PLIP yourself (not a pip dependency here):
+#   conda install -c conda-forge plip
+#   or pip install plip
+
+# To cross-check structures with MDAnalysis (optional)
+# MDAnalysis>=2.6
+
+# To download AlphaFold models over the network (optional)
+# requests>=2.28
